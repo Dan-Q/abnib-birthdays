@@ -5,7 +5,7 @@
     <atom:link href="https://abnib.co.uk/birthdays.xml" rel="self" type="application/rss+xml" />
     <link>https://abnib.co.uk/</link>
     <description>Birthdays and other special events of Abnibbers, their partners, and their children</description>
-    <lastBuildDate>Tue, 08 Dec 2026 17:23:26 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 02:59:35 +0000</lastBuildDate>
     <language>en-GB</language>
     <sy:updatePeriod>daily</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -14,6 +14,18 @@
         <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
         <guid isPermaLink="false">jimmy-2026-7@birthdays.abnib.co.uk</guid>
         <link>https://abnib.co.uk/#jimmy-2026-7@birthdays.abnib.co.uk</link>
+        <description><![CDATA[
+          It's on Thursday 10 December 2026.
+        ]]></description>
+        <abnib:longdesc><![CDATA[
+          Jimmy's birthday is on Thursday 10 December 2026.
+        ]]></abnib:longdesc>
+      </item>
+      <item>
+        <title><![CDATA[Jimmy's birthday is tomorrow]]></title>
+        <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="false">jimmy-2026-1@birthdays.abnib.co.uk</guid>
+        <link>https://abnib.co.uk/#jimmy-2026-1@birthdays.abnib.co.uk</link>
         <description><![CDATA[
           It's on Thursday 10 December 2026.
         ]]></description>
