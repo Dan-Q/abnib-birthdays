@@ -1,11 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <birthdays>
     <birthday>
-      <name><![CDATA[ Jimmy's birthday ]]></name>
-      <date>Thursday 10 December 2026</date>
-      <datetime>2026-12-10</datetime>
-    </birthday>
-    <birthday>
       <name><![CDATA[ Jen's 42nd birthday ]]></name>
       <date>Tuesday 5 January 2027</date>
       <datetime>2027-01-05</datetime>
@@ -209,5 +204,10 @@
       <name><![CDATA[ JTA and Ruth's 17th wedding anniversary ]]></name>
       <date>Saturday 27 November 2027</date>
       <datetime>2027-11-27</datetime>
+    </birthday>
+    <birthday>
+      <name><![CDATA[ Jimmy's birthday ]]></name>
+      <date>Friday 10 December 2027</date>
+      <datetime>2027-12-10</datetime>
     </birthday>
 </birthdays>
