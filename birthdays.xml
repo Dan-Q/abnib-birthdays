@@ -5,7 +5,7 @@
     <atom:link href="https://abnib.co.uk/birthdays.xml" rel="self" type="application/rss+xml" />
     <link>https://abnib.co.uk/</link>
     <description>Birthdays and other special events of Abnibbers, their partners, and their children</description>
-    <lastBuildDate>Wed, 30 Dec 2026 23:02:49 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 04:11:51 +0000</lastBuildDate>
     <language>en-GB</language>
     <sy:updatePeriod>daily</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -19,6 +19,19 @@
         ]]></description>
         <abnib:longdesc><![CDATA[
           Jen's 42nd birthday is on Tuesday 5 January 2027.
+        ]]></abnib:longdesc>
+      </item>
+      <item>
+        <title><![CDATA[Annabel's 13th birthday is in 7 days]]></title>
+        <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="false">annabel-2027-7@birthdays.abnib.co.uk</guid>
+        <link>https://abnib.co.uk/#annabel-2027-7@birthdays.abnib.co.uk</link>
+        <description><![CDATA[
+          It's on Thursday 7 January 2027.
+            On WhatsApp? Send greetings via Dan or JTA.
+        ]]></description>
+        <abnib:longdesc><![CDATA[
+          Annabel's 13th birthday is on Thursday 7 January 2027.
         ]]></abnib:longdesc>
       </item>
   </channel>
